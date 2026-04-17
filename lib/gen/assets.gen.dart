@@ -14,6 +14,27 @@ import 'package:flutter/widgets.dart';
 class $AssetsIconsGen {
   const $AssetsIconsGen();
 
+  /// File path: assets/icons/Bookmark.svg
+  String get bookmarkSvg => 'assets/icons/Bookmark.svg';
+
+  /// File path: assets/icons/bookmark.svg
+  String get bookmarkSvg_ => 'assets/icons/bookmark.svg';
+
+  /// File path: assets/icons/Category.svg
+  String get category => 'assets/icons/Category.svg';
+
+  /// File path: assets/icons/Home.svg
+  String get homeSvg => 'assets/icons/Home.svg';
+
+  /// File path: assets/icons/home.svg
+  String get homeSvg_ => 'assets/icons/home.svg';
+
+  /// File path: assets/icons/Profile.svg
+  String get profileSvg => 'assets/icons/Profile.svg';
+
+  /// File path: assets/icons/profile.svg
+  String get profileSvg_ => 'assets/icons/profile.svg';
+
   /// File path: assets/icons/apple.png
   AssetGenImage get apple => const AssetGenImage('assets/icons/apple.png');
 
@@ -21,7 +42,17 @@ class $AssetsIconsGen {
   AssetGenImage get google => const AssetGenImage('assets/icons/google.png');
 
   /// List of all assets
-  List<AssetGenImage> get values => [apple, google];
+  List<dynamic> get values => [
+        bookmarkSvg,
+        bookmarkSvg_,
+        category,
+        homeSvg,
+        homeSvg_,
+        profileSvg,
+        profileSvg_,
+        apple,
+        google
+      ];
 }
 
 class $AssetsTranslationsGen {

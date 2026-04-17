@@ -1,12 +1,10 @@
-import 'package:dio/dio.dart';
+import 'package:bookstore/core/networking/dio_helper.dart';
 
 class AuthRepo {
-  static Dio dio = Dio();
-
   static Future<bool> login({required String email, required String password}) async {
     try {
-      final response = await dio.post(
-        'https://codingarabic.online/api/login',
+      final response = await DioHelper.dio!.post(
+        'login',
         data: {
           "email": email,
           "password": password,

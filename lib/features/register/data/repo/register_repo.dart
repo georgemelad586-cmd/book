@@ -1,8 +1,6 @@
-import 'package:dio/dio.dart';
+import 'package:bookstore/core/networking/dio_helper.dart';
 
 class RegisterRepo {
-  static Dio dio = Dio();
-
   static Future<bool> register({
     required String email,
     required String name,
@@ -10,8 +8,8 @@ class RegisterRepo {
     required String passwordConfirmation,
   }) async {
     try {
-      final response = await dio.post(
-        'https://codingarabic.online/api/register',
+      final response = await DioHelper.dio!.post(
+        'register',
         data: {
           "email": email,
           "name": name,

@@ -93,7 +93,7 @@ class _AuthScreenState extends State<AuthScreen> {
                   ),
                 );
               } else if (state is AuthErrorState) {
-                Navigator.pop(context); // Close loading
+                Navigator.pop(context); 
                 showDialog(
                   context: context,
                   builder: (context) => const AlertDialog(
